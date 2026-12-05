@@ -1,6 +1,6 @@
-# ETH Tomorrow: Sharpest Price Call Wins
+# eth-tomorrow-price-call-20261205
 
-Entry for the make.fun bounty: https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0
+ETH Tomorrow: Sharpest Price Call Wins — entry for the make.fun bounty: https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0
 
 [![Bounty](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
 [![Rank](https://make.fun/badge/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0/freysiatiara/eth-tomorrow-price-call-20261205/rank.svg)](https://make.fun/bounty/u-hamsyh-eth-tomorrow-sharpest-price-call-wins-3-9e1074d0)
